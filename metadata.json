@@ -1,0 +1,6 @@
+{
+  "name": "Portefólio e Atividades de Enfermagem",
+  "description": "Plataforma para registo de formação de enfermagem (como formando e formador), diários clínicos, certificados e exportação de relatórios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
